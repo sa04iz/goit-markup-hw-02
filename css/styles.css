@@ -17,14 +17,14 @@ a{
 
 
 .header-logo{
-    color: #4d5ae5;
+        color: #4d5ae5;
         font-family: Raleway, sans-serif;
         font-size: 18px;
         font-weight: 700;
-        line-height: 21px;
+        line-height: 1.17;
         letter-spacing: 0.54px;
         text-transform: uppercase;
-}
+    }
 
 
 .header-logo .logo-part{
@@ -47,11 +47,11 @@ a{
 
 
 .contacts-link{
-    color: #434455;
+        color: #434455;
         font-size: 16px;
-        line-height: 24px;
+        line-height: 1.5;
         letter-spacing: 0.32px;
-}
+    }
 
 .nav-link:hover,
 .nav-link:focus,
@@ -60,25 +60,34 @@ a{
     color: #404bbf;
 }
 
-.main-section-button:hover,
-.main-section-button:focus{
+button:hover,
+button:focus{
      background-color: #404bbf;}
 
 .main-section{
     
    background-color: #2e2f42;}
 
-.main-h1{
-    color: #fff;}
+h1{
+    font-size: 56px;
+        font-weight: 700;
+        color: #fff;
+        line-height: 1.07;
+        letter-spacing: 1.12px;
+    }
 
-.main-section-button{
+button {
     background-color: #4D5AE5;
     color:#fff;
     border-color:#000;
+    cursor: pointer;
+    
 }
 
 
-        
+.team-section{
+    background-color: #F4F4FD;
+}
 
 
    .page-footer{
@@ -86,22 +95,22 @@ a{
 }
 
 .footer-logo{
-    color: #4d5ae5;
+        color: #4d5ae5;
         font-family: Raleway, sans-serif;
         font-size: 18px;
         font-weight: 700;
-        line-height: 21px;
+        line-height: 1.17;
         letter-spacing: 0.54px;
         text-transform: uppercase;
-}
+    }
 
 .footer-logo .logo-part{
     color: #f4f4fd;
 }
 
 .page-footer > p{
-    color: #f4f4fd;
+        color: #f4f4fd;
         font-size: 16px;
-        line-height: 24px;
+        line-height: 1.5;
         letter-spacing: 0.32px;
-}
+    }
