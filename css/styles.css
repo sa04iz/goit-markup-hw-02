@@ -69,11 +69,11 @@ button:focus{
    background-color: #2e2f42;}
 
 h1{
-    font-size: 56px;
+    font-size: 56;
         font-weight: 700;
         color: #fff;
         line-height: 1.07;
-        letter-spacing: 1.12px;
+        letter-spacing: 1.12;
     }
 
 button {
@@ -87,20 +87,29 @@ button {
 
 .team-section{
     background-color: #F4F4FD;
+           
 }
 
+.team,
+.team-members, 
+.member-role{
+    text-align: center;
+}
 
-   .page-footer{
+.team-foto{
+        background-color: #fff;}
+
+.page-footer{
     background-color: #2E2F42;
 }
 
 .footer-logo{
         color: #4d5ae5;
         font-family: Raleway, sans-serif;
-        font-size: 18px;
+        font-size: 18;
         font-weight: 700;
         line-height: 1.17;
-        letter-spacing: 0.54px;
+        letter-spacing: 0.54;
         text-transform: uppercase;
     }
 
@@ -110,7 +119,7 @@ button {
 
 .page-footer > p{
         color: #f4f4fd;
-        font-size: 16px;
+        font-size: 16;
         line-height: 1.5;
-        letter-spacing: 0.32px;
+        letter-spacing: 0.32;
     }
