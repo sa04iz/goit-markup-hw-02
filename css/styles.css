@@ -18,6 +18,7 @@ a{
 
 
 .header-logo{
+    font-family: "Raleway", sans-serif;
             font-weight: 700;
             font-size: 18px;
             line-height: 1.16667;
@@ -83,21 +84,19 @@ cursor: pointer;
         line-height: 1.07143;
         letter-spacing: 0.02em;
         text-align: center;
-        color: #fff;
-    
+    color: #fff;
     }
+
 
 .button-header {
     background-color: #4D5AE5;
-    color:#fff;
-    border-color:#000;
-    cursor: pointer;
-        font-weight: 500;
+     border-color:#000;
+    font-weight: 500;
         font-size: 16px;
         line-height: 1.5;
         letter-spacing: 0.04em;
         color: #fff;
-    
+        cursor: pointer;
 }
 
 .features-title{
@@ -123,6 +122,15 @@ cursor: pointer;
            
 }
 
+.team-title {
+        font-weight: 700;
+            font-size: 36px;
+            line-height: 1.11111;
+            letter-spacing: 0.02em;
+            text-align: center;
+}
+
+
 .team-members{
     font-weight: 500;
         font-size: 20px;
@@ -138,16 +146,7 @@ cursor: pointer;
     text-align: center;
     color: #434455;
 
-}
-
-
-.solution,
-.team,
-.team-members, 
-.member-role{
-    text-align: center;
-}
-
+} 
 .team-foto{
     background-color: #fff;
 }
@@ -181,11 +180,13 @@ cursor: pointer;
 
 .footer-logo,
 .logo-part {
+    font-family: "Raleway", sans-serif;
     font-weight: 700;
     font-size: 18px;
     line-height: 1.16667;
     letter-spacing: 0.03em;
-    text-transform: uppercase;}
+    text-transform: uppercase;
+}
 
 .footer-logo{
         color: #4d5ae5;
