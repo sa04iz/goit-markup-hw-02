@@ -38,11 +38,17 @@ a{
         font-weight: 500;
         line-height: 24px;
         letter-spacing: 0.32px;
+        
 }
 
 
+.nav-item{
+cursor: pointer;
+}
+
 .contacts{
-    font-style: normal;
+    font-style:normal;
+    cursor: pointer;
 }
 
 
@@ -50,7 +56,7 @@ a{
         color: #434455;
         font-size: 16px;
         line-height: 1.5;
-        letter-spacing: 0.32px;
+        letter-spacing: 0.32;
     }
 
 .nav-link:hover,
@@ -60,29 +66,45 @@ a{
     color: #404bbf;
 }
 
-button:hover,
-button:focus{
-     background-color: #404bbf;}
+.button-header:hover,
+.button-header:focus{
+
+     background-color: #404bbf;
+    }
 
 .main-section{
     
    background-color: #2e2f42;}
 
-h1{
-    font-size: 56;
+.solution{
         font-weight: 700;
+        font-size: 56px;
+        line-height: 1.07143;
+        letter-spacing: 0.02em;
+        text-align: center;
         color: #fff;
-        line-height: 1.07;
-        letter-spacing: 1.12;
+    
     }
 
-button {
+.button-header {
     background-color: #4D5AE5;
     color:#fff;
     border-color:#000;
     cursor: pointer;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 1.5;
+        letter-spacing: 0.04em;
+        color: #fff;
     
 }
+
+.features-content{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;}
 
 
 .team-section{
@@ -90,6 +112,8 @@ button {
            
 }
 
+
+.solution,
 .team,
 .team-members, 
 .member-role{
@@ -118,7 +142,7 @@ button {
     color: #f4f4fd;
 }
 
-.page-footer > p{
+.footer-text{
         color: #f4f4fd;
         font-size: 16;
         line-height: 1.5;
